@@ -7,4 +7,4 @@
 ### @quintype/seo Deployment
 |_Github_id_|_Feature/Defect_|_Description_|QA Sign-off|Comment|
 |---------|--------|--------------|---------|----------|
-|[#179](https://github.com/quintype/quintype-amp/issues/179)|Bug-fix|Custom Timezone in structured data| Yes |NA|
+|[#179](https://github.com/quintype/quintype-amp/issues/179)|Feature|Custom Timezone in structured data| Yes |NA|
