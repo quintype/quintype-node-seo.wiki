@@ -7,4 +7,4 @@
 ### @quintype/seo Deployment
 |_Github_id_|_Feature/Defect_|_Description_|QA Sign-off|Comment|
 |---------|--------|--------------|---------|----------|
-|[#261](https://github.com/quintype/ace-planning/issues/261)|Bug-fix|Add T string to the custom timezone| Yes |NA|
+|[#261](https://github.com/quintype/ace-planning/issues/261)|Defect|Add T string to the custom timezone| Yes |NA|
