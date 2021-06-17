@@ -9,7 +9,7 @@ Release Notes
 
 
 
-### @quintype/framework enhancement Release
+### @quintype/seo enhancement Release
 |_Github_id_|_Feature/Defect_|_Description_|_Toggle ON/OFF/NA_|_Automation_|QA Sign-off|DoD|Config Required|
 |---------|--------|--------------|---------|----------|----------|----------|----------|
 |[#305](https://github.com/quintype/ace-planning/issues/305)|Standardize linter across malibu and libraries|NA|NA|NA|NA|NA|No|
