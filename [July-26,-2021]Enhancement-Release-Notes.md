@@ -12,6 +12,6 @@ Release Notes
 ### @quintype/seo enhancement Release
 |_Github_id_|_Feature/Defect_|_Description_|_Toggle ON/OFF/NA_|_Automation_|QA Sign-off|DoD|Config Required|
 |---------|--------|--------------|---------|----------|----------|----------|----------|
-|[#486](https://github.com/quintype/ace-planning/issues/486)|Add support for og:image:alt and twitter:image:alt in Quintype node seo|NA|NA|NA|NA|NA|No|
+|[#486](https://github.com/quintype/ace-planning/issues/486)|Add support for og:image:alt and twitter:image:alt in Quintype node seo|NA|NA|NA|YES|NA|No|
 
 
